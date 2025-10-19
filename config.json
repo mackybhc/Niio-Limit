@@ -4,17 +4,17 @@
     "MAINTENANCE": false,
     "allowInbox": false,
     "BOTNAME": " 💢 ",
-    "AMDIN_NAME": "Lương Trường Khôi",
+    "AMDIN_NAME": "Ngô Nhật Huy",
     "keyRent": "Lunar",
     "FACEBOOK_ADMIN": "",
-    "PREFIX": ".",
+    "PREFIX": "!",
     "box_admin": "",
     "ADMINBOT": [
-        "",
+        "100036696733635",
         ""
     ],
     "NDH": [
-        "",
+        "100036696733635",
         ""
     ],
     "autoCleanCache": {
